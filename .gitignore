@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Gazebo
+*.log
+
+# Word/Excel documents (생성된 문서)
+docs/*.docx
+docs/generate_docx.py
+docs/.~lock.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.override.yml
+
+# 임시 world 파일
+.tmp_worlds/
+
+# GCS 커맨드 파일 (런타임 생성)
+gcs_command.json
+
+# Word lock 파일
+.~lock.*
+
+# 기술 문서 (프로젝트 루트)
+*.docx
+
+# 스크린샷 이미지
+*.png
+*.jpg
+*.jpeg
